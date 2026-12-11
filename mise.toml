@@ -13,7 +13,7 @@ golangci-lint = "2.14.0"
 protoc-gen-go = "1.36.12"          # tem de coincidir com google.golang.org/protobuf (backend/go.mod); verificado por make gen-check
 # Caminho explícito: o nome curto "protoc-gen-connect-go" do registo do mise aponta para a v1.
 # Compilado pelo Go (sem checksum no mise.lock; protegido pelo checksum database do Go).
-"go:connectrpc.com/connect/v2/cmd/protoc-gen-connect-go" = "2.0.0"   # tem de coincidir com connectrpc.com/connect/v2 (backend/go.mod); verificado por make gen-check
+"go:connectrpc.com/connect/v2/cmd/protoc-gen-connect-go" = "v2.1.0"   # tem de coincidir com connectrpc.com/connect/v2 (backend/go.mod); verificado por make gen-check
 # CI e qualidade (F0-05)
 gitleaks = "8.30.1"
 "go:golang.org/x/vuln/cmd/govulncheck" = "1.9.0"   # compilado pelo Go; protegido pelo checksum database do Go
